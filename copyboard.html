@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copy-Paste Helper</title>
+    <link rel="stylesheet" href="stylecopyboard.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📋 Clipboard Manager</h1>
+        <p class="subtitle">Type below or use the buttons to manage text.</p>
+
+        <textarea id="text-input" placeholder="Type something here..."></textarea>
+
+        <div class="button-group">
+            <button id="copy-btn" class="action-btn copy">
+                <span class="icon">📄</span> Copy Text
+            </button>
+            <button id="paste-btn" class="action-btn paste">
+                <span class="icon">📋</span> Paste Text
+            </button>
+        </div>
+
+        <p id="status-msg" class="status-msg">Ready</p>
+    </div>
+
+    <script src="copyboard.js"></script>
+</body>
+</html>
